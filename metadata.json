@@ -1,0 +1,6 @@
+{
+  "name": "Yousafzai Store",
+  "description": "Discover, customize, and checkout elite high-performance and lifestyle footwear.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
